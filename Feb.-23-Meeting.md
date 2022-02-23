@@ -1,6 +1,7 @@
 February 23, 2022 Meeting
 
-@mrm815
+**@mrm815**
+
 #4 (Re-Opened):
 Removing pull-up resistors from schematic.
 Raspberry pi contains internal pull-resistors.
@@ -24,7 +25,8 @@ No comments. All in order.
 No comments. All in order.
 
 
-@LBP311
+**@LBP311**
+
 #36 (Closed):
 No comments. All in order.
 
@@ -32,6 +34,7 @@ No comments. All in order.
 No comments. All in order.
 
 #27 (Closed):
+Adding screenshot of working demo file.
 Code was further along than implementing Stub functions when @mrm815 reviewed it. All in order.
 
 #35 (Closed):
