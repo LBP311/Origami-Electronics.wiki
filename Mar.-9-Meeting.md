@@ -6,3 +6,4 @@ Further clarified issues for setup, demo, and library files.
 Discussed better report writing techniques.
 
 The meeting was extremely helpful but I am finding myself a little behind.
+I have informed my partner, Moose, of all the discussed topics.
